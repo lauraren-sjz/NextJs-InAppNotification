@@ -154,6 +154,11 @@
   resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.2.tgz#9a6e2d05f4b6692e1801cd4fb176ad823930ed5e"
   integrity sha512-JiDShH45zKHWyGe4ZNVRrCjBz8Nh9TMmZG1kh4QTK8hCBTWBi8Da+i7s1fJw7/lYpM4ccepSNfqzZ/QvABBi5g==
 
+"@babel/runtime@^7.29.2":
+  version "7.29.7"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.7.tgz#12022450c45a4da6d8d8287b18a4ff2ddb23f768"
+  integrity sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==
+
 "@babel/template@^7.24.7", "@babel/template@^7.28.6":
   version "7.28.6"
   resolved "https://registry.yarnpkg.com/@babel/template/-/template-7.28.6.tgz#0e7e56ecedb78aeef66ce7972b082fce76a23e57"
@@ -207,6 +212,27 @@
   dependencies:
     "@babel/helper-string-parser" "^7.27.1"
     "@babel/helper-validator-identifier" "^7.28.5"
+
+"@base-ui/react@^1.5.0":
+  version "1.6.0"
+  resolved "https://registry.yarnpkg.com/@base-ui/react/-/react-1.6.0.tgz#143a892157224a57046f3f4886c025eba173c258"
+  integrity sha512-/jzjTWJYXhRFO45Bev9lc3cHbmjzCMpUqbMZ2AgKy/z25mY9B6shGSNcXcjQar9n5doM0KYW1W8fcFv2jZBuMw==
+  dependencies:
+    "@babel/runtime" "^7.29.2"
+    "@base-ui/utils" "0.3.1"
+    "@floating-ui/react-dom" "^2.1.8"
+    "@floating-ui/utils" "^0.2.11"
+    use-sync-external-store "^1.6.0"
+
+"@base-ui/utils@0.3.1":
+  version "0.3.1"
+  resolved "https://registry.yarnpkg.com/@base-ui/utils/-/utils-0.3.1.tgz#329b4fbd5e66a78a93df68223061224f474e5c0f"
+  integrity sha512-gFFiltORVmW/N6IILTGxizP3PBpVpysqML1ALY5Vk0mH+7faVkCknOU31goYHN5Aoek2dkjxva1XOD2Ce9WuIg==
+  dependencies:
+    "@babel/runtime" "^7.29.2"
+    "@floating-ui/utils" "^0.2.11"
+    reselect "^5.2.0"
+    use-sync-external-store "^1.6.0"
 
 "@emnapi/core@^1.4.3":
   version "1.9.2"
@@ -310,6 +336,13 @@
   dependencies:
     "@floating-ui/utils" "^0.2.11"
 
+"@floating-ui/core@^1.8.0":
+  version "1.8.0"
+  resolved "https://registry.yarnpkg.com/@floating-ui/core/-/core-1.8.0.tgz#d01c0bbea02e4a57f6fd7d5de6fc2c5c7dca40e1"
+  integrity sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ==
+  dependencies:
+    "@floating-ui/utils" "^0.2.12"
+
 "@floating-ui/dom@^1.7.6":
   version "1.7.6"
   resolved "https://registry.yarnpkg.com/@floating-ui/dom/-/dom-1.7.6.tgz#f915bba5abbb177e1f227cacee1b4d0634b187bf"
@@ -318,6 +351,14 @@
     "@floating-ui/core" "^1.7.5"
     "@floating-ui/utils" "^0.2.11"
 
+"@floating-ui/dom@^1.8.0":
+  version "1.8.0"
+  resolved "https://registry.yarnpkg.com/@floating-ui/dom/-/dom-1.8.0.tgz#8a20e6facbe2456afdbeb6c8b968a72df689cf63"
+  integrity sha512-yXSrzeHZBTZadLOlfyhCkJHNeLJnHRnRInwdZ40L7ZiaAtrBwoYlsDrX3v5zB1Utk7CLfzcOVnVVWoXEky7Ceg==
+  dependencies:
+    "@floating-ui/core" "^1.8.0"
+    "@floating-ui/utils" "^0.2.12"
+
 "@floating-ui/react-dom@^2.0.0":
   version "2.1.8"
   resolved "https://registry.yarnpkg.com/@floating-ui/react-dom/-/react-dom-2.1.8.tgz#5fb5a20d10aafb9505f38c24f38d00c8e1598893"
@@ -325,10 +366,22 @@
   dependencies:
     "@floating-ui/dom" "^1.7.6"
 
+"@floating-ui/react-dom@^2.1.8":
+  version "2.1.9"
+  resolved "https://registry.yarnpkg.com/@floating-ui/react-dom/-/react-dom-2.1.9.tgz#f42a5f469ea56d6f2e2751efa1cf936243a87355"
+  integrity sha512-JDjEFGCpImxDCA7JJKviA0M9+RtmJdj0m/NVU5IMgBK+AmZouAQQ7/+2GLH0GXXY0YMw9oXPB8hKdbPYg5QLYg==
+  dependencies:
+    "@floating-ui/dom" "^1.8.0"
+
 "@floating-ui/utils@^0.2.11":
   version "0.2.11"
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.11.tgz#a269e055e40e2f45873bae9d1a2fdccbd314ea3f"
   integrity sha512-RiB/yIh78pcIxl6lLMG0CgBXAZ2Y0eVHqMPYugu+9U0AeT6YBeiJpf7lbdJNIugFP5SIjwNRgo4DhR1Qxi26Gg==
+
+"@floating-ui/utils@^0.2.12":
+  version "0.2.12"
+  resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.12.tgz#afefe785949f16ac4cdd1e695935a321572dd56a"
+  integrity sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
 
 "@humanfs/core@^0.19.1":
   version "0.19.1"
@@ -756,7 +809,7 @@
   resolved "https://registry.yarnpkg.com/@radix-ui/react-direction/-/react-direction-1.1.1.tgz#39e5a5769e676c753204b792fbe6cf508e550a14"
   integrity sha512-1UEWRX6jnOA2y4H5WczZ44gOOjTEmlqv1uNW4GAJEO5+bauCBhv8snY65Iw5/VOS/ghKN9gr2KjnLKxrsvoMVw==
 
-"@radix-ui/react-dismissable-layer@1.1.11", "@radix-ui/react-dismissable-layer@^1.1.11":
+"@radix-ui/react-dismissable-layer@1.1.11":
   version "1.1.11"
   resolved "https://registry.yarnpkg.com/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.1.11.tgz#e33ab6f6bdaa00f8f7327c408d9f631376b88b37"
   integrity sha512-Nqcp+t5cTB8BinFkZgXiMJniQH0PsUt2k51FUhbdfeKvc4ACcG2uQniY/8+h1Yv6Kza4Q7lD7PQV0z0oicE0Mg==
@@ -803,30 +856,6 @@
   dependencies:
     "@radix-ui/react-use-layout-effect" "1.1.1"
 
-"@radix-ui/react-menu@^2.1.16":
-  version "2.1.16"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-menu/-/react-menu-2.1.16.tgz#528a5a973c3a7413d3d49eb9ccd229aa52402911"
-  integrity sha512-72F2T+PLlphrqLcAotYPp0uJMr5SjP5SL01wfEspJbru5Zs5vQaSHb4VB3ZMJPimgHHCHG7gMOeOB9H3Hdmtxg==
-  dependencies:
-    "@radix-ui/primitive" "1.1.3"
-    "@radix-ui/react-collection" "1.1.7"
-    "@radix-ui/react-compose-refs" "1.1.2"
-    "@radix-ui/react-context" "1.1.2"
-    "@radix-ui/react-direction" "1.1.1"
-    "@radix-ui/react-dismissable-layer" "1.1.11"
-    "@radix-ui/react-focus-guards" "1.1.3"
-    "@radix-ui/react-focus-scope" "1.1.7"
-    "@radix-ui/react-id" "1.1.1"
-    "@radix-ui/react-popper" "1.2.8"
-    "@radix-ui/react-portal" "1.1.9"
-    "@radix-ui/react-presence" "1.1.5"
-    "@radix-ui/react-primitive" "2.1.3"
-    "@radix-ui/react-roving-focus" "1.1.11"
-    "@radix-ui/react-slot" "1.2.3"
-    "@radix-ui/react-use-callback-ref" "1.1.1"
-    aria-hidden "^1.2.4"
-    react-remove-scroll "^2.6.3"
-
 "@radix-ui/react-popper@1.2.8":
   version "1.2.8"
   resolved "https://registry.yarnpkg.com/@radix-ui/react-popper/-/react-popper-1.2.8.tgz#a79f39cdd2b09ab9fb50bf95250918422c4d9602"
@@ -849,14 +878,6 @@
   integrity sha512-bpIxvq03if6UNwXZ+HTK71JLh4APvnXntDc6XOX8UVq4XQOVl7lwok0AvIl+b8zgCw3fSaVTZMpAPPagXbKmHQ==
   dependencies:
     "@radix-ui/react-primitive" "2.1.3"
-    "@radix-ui/react-use-layout-effect" "1.1.1"
-
-"@radix-ui/react-portal@^1.1.10":
-  version "1.1.10"
-  resolved "https://registry.yarnpkg.com/@radix-ui/react-portal/-/react-portal-1.1.10.tgz#9ff1ee78f4fb572d1dae01a4508c823f6d37e9cc"
-  integrity sha512-4kY9IVa6+9nJPsYmngK5Uk2kUmZnv7ChhHAFeQ5oaj8jrR1bIi3xww8nH71pz1/Ve4d/cXO3YxT8eikt1B0a8w==
-  dependencies:
-    "@radix-ui/react-primitive" "2.1.4"
     "@radix-ui/react-use-layout-effect" "1.1.1"
 
 "@radix-ui/react-presence@1.1.5":
@@ -1047,18 +1068,25 @@
   dependencies:
     "@radix-ui/react-slot" "^1.2.4"
 
-"@telegraph/button@>=0.6.0", "@telegraph/button@^0.7.0":
-  version "0.7.0"
-  resolved "https://registry.yarnpkg.com/@telegraph/button/-/button-0.7.0.tgz#a83784a3d669668a596738a65174df698b8cf531"
-  integrity sha512-CTcS3VDKFe76kOzuK9BaRX6liDzHsLwotIWQhc8VUJxpQmyYSXMRX0M0JeSkk/MKXfAxK0alYySzGQXe/Kl+JQ==
+"@telegraph/appearance@^0.0.14":
+  version "0.0.14"
+  resolved "https://registry.yarnpkg.com/@telegraph/appearance/-/appearance-0.0.14.tgz#4abd79a663311809d5c1d3c8a4555c78377bcf93"
+  integrity sha512-UMs8uvzfkrHjQ+h4FS5UVU6MkX9hgn1/GFxzItoTPXznYVU2FyMWlGlrJKLrqI2hKuF2qNjL4o7WhYM8z/yozA==
   dependencies:
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/icon" "^0.5.0"
-    "@telegraph/layout" "^0.5.0"
-    "@telegraph/style-engine" "^0.3.2"
-    "@telegraph/typography" "^0.4.0"
+    "@telegraph/helpers" "^0.1.0"
+
+"@telegraph/button@>=0.6.0", "@telegraph/button@^0.7.0", "@telegraph/button@^0.7.4":
+  version "0.7.4"
+  resolved "https://registry.yarnpkg.com/@telegraph/button/-/button-0.7.4.tgz#3e50e710679406cefaf6bffbf07eaaaaedd1fc49"
+  integrity sha512-jIaoT/7gAVh5DwrV4u+2CuXyLlVqFrY/n25ZXaRviruJn8SOVr2DEvR3+H1NuNWKGkiNgoaXucM/JEwwI7aLUw==
+  dependencies:
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/icon" "^0.5.4"
+    "@telegraph/layout" "^0.5.3"
+    "@telegraph/style-engine" "^0.3.7"
+    "@telegraph/typography" "^0.4.2"
     clsx "^2.1.1"
-    lucide-react "^0.544.0"
+    lucide-react "^1.23.0"
 
 "@telegraph/button@^0.6.0":
   version "0.6.0"
@@ -1073,28 +1101,23 @@
     clsx "^2.1.1"
     lucide-react "^0.544.0"
 
-"@telegraph/combobox@0.3.1", "@telegraph/combobox@>=0.2.7":
-  version "0.3.1"
-  resolved "https://registry.yarnpkg.com/@telegraph/combobox/-/combobox-0.3.1.tgz#170ee2382474a17ebb1bbc9fb84370e347cfc729"
-  integrity sha512-JFeMIf+7vbI+XMqhRGArQswniskMXnXPkdy1skV6v2DdN6eFOgD6OsdhwHDMJJKjiyrbb66ODeQK+KQeTupZzw==
+"@telegraph/combobox@0.4.2", "@telegraph/combobox@>=0.2.7":
+  version "0.4.2"
+  resolved "https://registry.yarnpkg.com/@telegraph/combobox/-/combobox-0.4.2.tgz#164a5d2a9afee396cd2a89154680ebce7525abe9"
+  integrity sha512-j3+omppoTkcONmOLi2ysHLHGLSHjl9fU08ru6vC3MZ6Qeh9FJdJuWTQztAvn9LS/ZO88CdEYbrgQvP+R0WquHA==
   dependencies:
-    "@radix-ui/react-dismissable-layer" "^1.1.11"
-    "@radix-ui/react-menu" "^2.1.16"
-    "@radix-ui/react-portal" "^1.1.10"
-    "@radix-ui/react-use-controllable-state" "^1.2.2"
-    "@radix-ui/react-visually-hidden" "^1.2.4"
-    "@telegraph/button" "^0.7.0"
-    "@telegraph/compose-refs" "^0.0.8"
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/icon" "^0.5.0"
-    "@telegraph/input" "^0.4.0"
-    "@telegraph/layout" "^0.5.0"
-    "@telegraph/menu" "^0.3.4"
-    "@telegraph/tag" "^0.2.3"
-    "@telegraph/tooltip" "^0.3.0"
-    "@telegraph/truncate" "^0.1.3"
-    "@telegraph/typography" "^0.4.0"
-    lucide-react "^0.544.0"
+    "@telegraph/button" "^0.7.4"
+    "@telegraph/compose-refs" "^0.0.9"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/icon" "^0.5.4"
+    "@telegraph/input" "^0.4.2"
+    "@telegraph/layout" "^0.5.3"
+    "@telegraph/menu" "^0.5.3"
+    "@telegraph/tag" "^0.2.8"
+    "@telegraph/tooltip" "^0.5.0"
+    "@telegraph/truncate" "^0.1.6"
+    "@telegraph/typography" "^0.4.2"
+    lucide-react "^1.23.0"
     motion "^12.38.0"
 
 "@telegraph/compose-refs@^0.0.8":
@@ -1102,55 +1125,66 @@
   resolved "https://registry.yarnpkg.com/@telegraph/compose-refs/-/compose-refs-0.0.8.tgz#259e61cffb37556c411088a9fab9fdd8f9363859"
   integrity sha512-cPqJoHg0nH/sSs9rlkYOp3L3J09Yc/wUGPv8Z6hHIP94iNBS6vHyt6wXxwfaitNT1UdFqXQd1+Jh7Qt06sitQg==
 
-"@telegraph/helpers@0.0.15", "@telegraph/helpers@^0.0.15":
+"@telegraph/compose-refs@^0.0.9":
+  version "0.0.9"
+  resolved "https://registry.yarnpkg.com/@telegraph/compose-refs/-/compose-refs-0.0.9.tgz#df106825d5e2d58d9c58e2ad7d3e33dc21cdce28"
+  integrity sha512-cR1rdlfMAFolSTD1M0xLYmwUu9e2w+pnfy3R7ouqP80EhbUrcddaWyTif9nVphZPTvYJ8wWXc3BxWxZmLgjTmw==
+
+"@telegraph/helpers@0.1.0", "@telegraph/helpers@^0.1.0":
+  version "0.1.0"
+  resolved "https://registry.yarnpkg.com/@telegraph/helpers/-/helpers-0.1.0.tgz#4cd6d663b0f742b1e40d8c0bf0f6c309aadf08af"
+  integrity sha512-Ft0Gvm+C8JEL4wxI6jCPI6v5RRTSs+jkToffg54IAsNDAQ7a83GK5b4gHDvtorLQlH/36YlGmkPCUnivyirnmA==
+  dependencies:
+    "@base-ui/react" "^1.5.0"
+
+"@telegraph/helpers@^0.0.15":
   version "0.0.15"
   resolved "https://registry.yarnpkg.com/@telegraph/helpers/-/helpers-0.0.15.tgz#0a2abc17a2417fa3ecffcd7e711e027fe7665c15"
   integrity sha512-j+Q7pYcv83cdb9/lT/dfRfTZRskqUNv1clSGxFFIT7wDLUF6KAC1nsCvqpBOlGAUQYRtRqaivOnJeXBVr2YYog==
 
-"@telegraph/icon@>=0.5.0", "@telegraph/icon@^0.5.0":
-  version "0.5.0"
-  resolved "https://registry.yarnpkg.com/@telegraph/icon/-/icon-0.5.0.tgz#1103bfd9b3b061755ffccc87e8386ec4cdf0f472"
-  integrity sha512-q6JmT77v0Z78YYom7V3WjoG3N+gQx5rHaqhwg7Ebi83h7LA+0u9fReV/Ntg+YVYAcyNoVNqJG7ZhdPbND7OoaQ==
+"@telegraph/icon@>=0.5.0", "@telegraph/icon@^0.5.0", "@telegraph/icon@^0.5.4":
+  version "0.5.4"
+  resolved "https://registry.yarnpkg.com/@telegraph/icon/-/icon-0.5.4.tgz#a4a54d6c51f91d34068f34302b332901f08cf269"
+  integrity sha512-hrNoynqb7YCpxRChL4iu3as0xE5yYvB/yqXE+MVPZcDgBqDiJM5m0xkvD0TpHj/m4uBOKAnhxszijbRuOTa/Aw==
   dependencies:
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/typography" "^0.4.0"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/typography" "^0.4.2"
     clsx "^2.1.1"
-    lucide-react "^0.544.0"
+    lucide-react "^1.23.0"
 
-"@telegraph/input@^0.4.0":
-  version "0.4.0"
-  resolved "https://registry.yarnpkg.com/@telegraph/input/-/input-0.4.0.tgz#6711800cba46bcf4a050d7f484a467a5f2ea4196"
-  integrity sha512-50a5BUdT/K9508bXXZXqSaWXbQ2W2y/USBjyBcBl5ygthnAFk7B5hWB0nD6KV9NIMUbH2rBf9e/4zLmncrClKQ==
+"@telegraph/input@^0.4.2":
+  version "0.4.2"
+  resolved "https://registry.yarnpkg.com/@telegraph/input/-/input-0.4.2.tgz#da484e442a4c1662136ae5ced3ca4be3e94502ab"
+  integrity sha512-8tt+5rroHu6NmjpySpNeZ4gYl1UXuctv+p4ZFU0qgFJFCQcMX6rhAmCNgRqNDyde6DX1tDjVdTWKdqAsbLK+uQ==
   dependencies:
-    "@radix-ui/react-slot" "^1.2.4"
-    "@telegraph/compose-refs" "^0.0.8"
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/layout" "^0.5.0"
-    "@telegraph/typography" "^0.4.0"
-    clsx "^2.1.1"
-
-"@telegraph/layout@>=0.5.0", "@telegraph/layout@^0.5.0":
-  version "0.5.0"
-  resolved "https://registry.yarnpkg.com/@telegraph/layout/-/layout-0.5.0.tgz#53020c5f03c88ded390d0dbb864edc8d223d296b"
-  integrity sha512-jb/00mqr3obN7Sg1vjVtPZQEK4335xPZI7ytxA1SMENXdIWly+TV5vY43blFO1ay4kt1aWLLd6ZCNyafzwCjjg==
-  dependencies:
-    "@telegraph/compose-refs" "^0.0.8"
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/style-engine" "^0.3.0"
+    "@telegraph/compose-refs" "^0.0.9"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/layout" "^0.5.2"
+    "@telegraph/typography" "^0.4.2"
     clsx "^2.1.1"
 
-"@telegraph/menu@^0.3.4":
-  version "0.3.4"
-  resolved "https://registry.yarnpkg.com/@telegraph/menu/-/menu-0.3.4.tgz#bb8bdfcfaa00789b3a5ecfe38756458262dd69e2"
-  integrity sha512-yhdFnBBr15y7IbXSwb0fgTqHJG1kkxSwW+KVPQrFmnMfMi1v2gx8gowqBYdZ0D8+KTGBMfF5LdXYPOh0iw8YdA==
+"@telegraph/layout@>=0.5.0", "@telegraph/layout@^0.5.0", "@telegraph/layout@^0.5.2", "@telegraph/layout@^0.5.3":
+  version "0.5.3"
+  resolved "https://registry.yarnpkg.com/@telegraph/layout/-/layout-0.5.3.tgz#e5097a738861d886c887ab31e04bb99431e138df"
+  integrity sha512-pGH1AIErKZS3xIHAuubUnYAxuiWtlMEK2sDFDZB0S/RLInY4Q04vQ4mCrm/OLPsL32MZ1DhRM80dJkJ3bxHxNA==
   dependencies:
-    "@radix-ui/react-menu" "^2.1.16"
-    "@radix-ui/react-use-controllable-state" "^1.2.2"
-    "@telegraph/button" "^0.7.0"
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/icon" "^0.5.0"
-    "@telegraph/layout" "^0.5.0"
-    lucide-react "^0.544.0"
+    "@telegraph/compose-refs" "^0.0.9"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/style-engine" "^0.3.6"
+    clsx "^2.1.1"
+
+"@telegraph/menu@^0.5.3":
+  version "0.5.3"
+  resolved "https://registry.yarnpkg.com/@telegraph/menu/-/menu-0.5.3.tgz#a89e720aa5622991f9cacacd6efaab69fdeb3ceb"
+  integrity sha512-KksOc+v5GjTqjkoGp7k5gzZZPE46LmwEJpzGquS/meCun8lM3xNNIH0mGENN+IVS2U76h33yUUosGkIEX9f3Rg==
+  dependencies:
+    "@base-ui/react" "^1.5.0"
+    "@telegraph/button" "^0.7.4"
+    "@telegraph/compose-refs" "^0.0.9"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/icon" "^0.5.4"
+    "@telegraph/layout" "^0.5.3"
+    lucide-react "^1.23.0"
     motion "^12.38.0"
 
 "@telegraph/segmented-control@>=0.2.4":
@@ -1166,23 +1200,23 @@
     lucide-react "^0.544.0"
     motion "^12.38.0"
 
-"@telegraph/select@>=0.0.90", "@telegraph/select@^0.0.92":
-  version "0.0.92"
-  resolved "https://registry.yarnpkg.com/@telegraph/select/-/select-0.0.92.tgz#4d2e21f9922db5e05ff82cb3ea53a2f9b30ae8ea"
-  integrity sha512-w0fo266YMqUiv7w1DkYgyHaJIXtByH1YN3EIIgBAbwo0PMfCUTYdPE/YuCuHCDWBqZVWlNqnF2kWJLe1s7ZA4A==
+"@telegraph/select@>=0.0.90", "@telegraph/select@^0.0.100":
+  version "0.0.100"
+  resolved "https://registry.yarnpkg.com/@telegraph/select/-/select-0.0.100.tgz#166b54bcddd0ba6462f3f76142df93f3264463c6"
+  integrity sha512-dDfmU+goHhE8FHowT9Y/sW4nMEitRL4qjvmGEIn3xPofEMYy2qNvEJxWdTFTSdXo1pXBa7gbZYgSs+zYMPu8SA==
   dependencies:
-    "@telegraph/combobox" "0.3.1"
-    "@telegraph/helpers" "0.0.15"
+    "@telegraph/combobox" "0.4.2"
+    "@telegraph/helpers" "0.1.0"
 
-"@telegraph/style-engine@^0.3.0", "@telegraph/style-engine@^0.3.2":
-  version "0.3.2"
-  resolved "https://registry.yarnpkg.com/@telegraph/style-engine/-/style-engine-0.3.2.tgz#b2efcabe1014170f2c89b041610f24d3c59112d1"
-  integrity sha512-RIG+IyeI7Xy4k344hVXl6UEFEa27AIRXWrB8OKfN/XuU2q3m5EDJDyhoBWV6onWf/TU6eLPj0uEDp7HsCEFI8Q==
+"@telegraph/style-engine@^0.3.0", "@telegraph/style-engine@^0.3.2", "@telegraph/style-engine@^0.3.6", "@telegraph/style-engine@^0.3.7":
+  version "0.3.7"
+  resolved "https://registry.yarnpkg.com/@telegraph/style-engine/-/style-engine-0.3.7.tgz#f08b46d7bc25e0896f6cceaac779e34a8e06a892"
+  integrity sha512-0hdDf3NvwvaChcZZysiFqEZAC2/+4RXJ2CuHWYO++jLrhxqJ72g6Rd39ITcj4vZegUmZ5JRrgAA2Y1luUlYX+Q==
   dependencies:
-    "@telegraph/tokens" "^0.2.0"
-    postcss "^8.5.6"
+    "@telegraph/tokens" "^0.2.2"
+    postcss "^8.5.17"
 
-"@telegraph/tag@>=0.2.1", "@telegraph/tag@^0.2.0", "@telegraph/tag@^0.2.3":
+"@telegraph/tag@>=0.2.1", "@telegraph/tag@^0.2.0":
   version "0.2.3"
   resolved "https://registry.yarnpkg.com/@telegraph/tag/-/tag-0.2.3.tgz#f2948beb6219b33dde4eac73c6adb8abf174b42e"
   integrity sha512-KgEQ+FVBICcCBJsyCyq7ZW77Xj+Vb2YGnz58VRklKTN6+KbO67pPhBeN+r/E36ioLN+P+DAKM1wPyN71U1kjcQ==
@@ -1198,13 +1232,29 @@
     lucide-react "^0.544.0"
     motion "^12.38.0"
 
-"@telegraph/textarea@^0.3.0":
-  version "0.3.0"
-  resolved "https://registry.yarnpkg.com/@telegraph/textarea/-/textarea-0.3.0.tgz#734968a7bd9e9b3968f86805b9f5390fc7d89723"
-  integrity sha512-g5sOaJWcqNfNx16BMwABy8fJEnEhoxlddLzi6I7IACZucZV/0yScjSCpsnIIg+mvujEX6fCcraQcvbPtJuK55Q==
+"@telegraph/tag@^0.2.8":
+  version "0.2.8"
+  resolved "https://registry.yarnpkg.com/@telegraph/tag/-/tag-0.2.8.tgz#daccde5725666e78298102456b493af003f18d9a"
+  integrity sha512-2qUiGoH1bk4IJl9z8h/fFaavs6ksdZ/yf1fEjz3KiPRTORjnXQOAHdFxyaHcCJpElV5qX3ebpc0kDWH/Wk8fZw==
   dependencies:
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/typography" "^0.4.0"
+    "@telegraph/button" "^0.7.4"
+    "@telegraph/compose-refs" "^0.0.9"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/icon" "^0.5.4"
+    "@telegraph/layout" "^0.5.3"
+    "@telegraph/tooltip" "^0.5.0"
+    "@telegraph/typography" "^0.4.2"
+    clsx "^2.1.1"
+    lucide-react "^1.23.0"
+    motion "^12.38.0"
+
+"@telegraph/textarea@^0.3.2":
+  version "0.3.2"
+  resolved "https://registry.yarnpkg.com/@telegraph/textarea/-/textarea-0.3.2.tgz#5969f221ddd247ad44bce718a1d51f49a4c4fe69"
+  integrity sha512-oB5UjmiOoS8csrQsmkXU+tmH/9J229LS/frM5eOHPwL7Si8HXtcF7ouLe/p9XLSxGaUgDclU0AmaA0304nbgYA==
+  dependencies:
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/typography" "^0.4.2"
 
 "@telegraph/toggle@>=0.1.3":
   version "0.1.3"
@@ -1221,10 +1271,10 @@
     "@telegraph/typography" "^0.4.0"
     lucide-react "^0.544.0"
 
-"@telegraph/tokens@>=0.2.0", "@telegraph/tokens@^0.2.0":
-  version "0.2.0"
-  resolved "https://registry.yarnpkg.com/@telegraph/tokens/-/tokens-0.2.0.tgz#c621e7c2b097327f3f3f7f5eed876745aa2b2858"
-  integrity sha512-2TsGX3Ir2/v2W5glrnF9cdvaPCPu/qo/w2p1DvVo/2zO3AtAL0qVNkmU1Fiqz2t42sNLyMiyhUrv/YPJ5P5F2Q==
+"@telegraph/tokens@>=0.2.0", "@telegraph/tokens@^0.2.2":
+  version "0.2.2"
+  resolved "https://registry.yarnpkg.com/@telegraph/tokens/-/tokens-0.2.2.tgz#2e98a4bfb578d1d145691032bfe964d2e4635ebd"
+  integrity sha512-0SwL/Wn6izhC9RgqvoNQQzIEDhZQ4ff1og/o/oVC4kT8KIw9kNKGMvaeIg6PoMjH+CJUGXCxHF6zoYHlUQ2ORA==
 
 "@telegraph/tooltip@>=0.2.2", "@telegraph/tooltip@^0.3.0":
   version "0.3.0"
@@ -1252,6 +1302,18 @@
     "@telegraph/typography" "^0.4.0"
     motion "^12.38.0"
 
+"@telegraph/tooltip@^0.5.0":
+  version "0.5.0"
+  resolved "https://registry.yarnpkg.com/@telegraph/tooltip/-/tooltip-0.5.0.tgz#1f8e9086de7cc91bd9c3efee4774239728362e2d"
+  integrity sha512-dmL+VwLPD6iIb9teQBhZERvbJw5+AQX1cr73AIqP9uL/Np5UJf0nwjuEa4f5qOvi/dv3TIskqlh9nbc7kaT/hw==
+  dependencies:
+    "@base-ui/react" "^1.5.0"
+    "@telegraph/appearance" "^0.0.14"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/layout" "^0.5.2"
+    "@telegraph/typography" "^0.4.2"
+    motion "^12.38.0"
+
 "@telegraph/truncate@^0.1.2":
   version "0.1.2"
   resolved "https://registry.yarnpkg.com/@telegraph/truncate/-/truncate-0.1.2.tgz#de53eef3f724192672e0dabb007866e1efb5eb43"
@@ -1261,23 +1323,23 @@
     "@telegraph/tooltip" "^0.2.1"
     "@telegraph/typography" "^0.4.0"
 
-"@telegraph/truncate@^0.1.3":
-  version "0.1.3"
-  resolved "https://registry.yarnpkg.com/@telegraph/truncate/-/truncate-0.1.3.tgz#5e6700fe20022defddcf0c5b376fde6a3ad29df1"
-  integrity sha512-TbvKxWdBiiYDdn13/QXzmQq2w3H1Jt8w7NmbEHgZF86nNsXyTRUtL8C+68VT64rmU/A4P2F7g/dE+3qiwn8Xhw==
+"@telegraph/truncate@^0.1.6":
+  version "0.1.6"
+  resolved "https://registry.yarnpkg.com/@telegraph/truncate/-/truncate-0.1.6.tgz#acd4d026d3e1548b5e723abc504dd49ea4aa6858"
+  integrity sha512-G0ljHstkbVBxnDNVDluBWUMnIhc9MZkQ+7SI6olfqt5pCtKwrYOL3YNrA+XLefdwsXPCXsXhD9kdD+56/1c1IA==
   dependencies:
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/tooltip" "^0.3.0"
-    "@telegraph/typography" "^0.4.0"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/tooltip" "^0.5.0"
+    "@telegraph/typography" "^0.4.2"
 
-"@telegraph/typography@>=0.4.0", "@telegraph/typography@^0.4.0":
-  version "0.4.0"
-  resolved "https://registry.yarnpkg.com/@telegraph/typography/-/typography-0.4.0.tgz#6dca8ecd391ba6a7bc249dee7e239a7e21222f18"
-  integrity sha512-PQ6lfyx4HpCWLWWnGWYPBJMNtPHJkuGw+VV0d7Mhn5GXe1e+0TaloPCOxe5SB27Vooxb+t09X+5/4cJKSGo/Qg==
+"@telegraph/typography@>=0.4.0", "@telegraph/typography@^0.4.0", "@telegraph/typography@^0.4.2":
+  version "0.4.2"
+  resolved "https://registry.yarnpkg.com/@telegraph/typography/-/typography-0.4.2.tgz#92dc6c04f3eb0d68b47034acf00bde5fff32ca66"
+  integrity sha512-huSgKP0jWjlZjnufxLpPBIBO5U1MaPYgOd9JQeHpjUzsR2Thqd+TZh4c7F61svoF2D5otkaWxWBvU7oI4X2hAQ==
   dependencies:
-    "@telegraph/helpers" "^0.0.15"
-    "@telegraph/layout" "^0.5.0"
-    "@telegraph/style-engine" "^0.3.2"
+    "@telegraph/helpers" "^0.1.0"
+    "@telegraph/layout" "^0.5.2"
+    "@telegraph/style-engine" "^0.3.6"
     clsx "^2.1.1"
 
 "@trivago/prettier-plugin-sort-imports@^4.3.0":
@@ -3106,10 +3168,10 @@ lucide-react@^0.544.0:
   resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-0.544.0.tgz#4719953c10fd53a64dd8343bb0ed16ec79f3eeef"
   integrity sha512-t5tS44bqd825zAW45UQxpG2CvcC4urOwn2TrwSH8u+MjeE+1NnWl6QqeQ/6NdjMqdOygyiT9p3Ev0p1NJykxjw==
 
-lucide-react@^1.14.0:
-  version "1.14.0"
-  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.14.0.tgz#3c3867749f5ff4eeb5a6f423557ec6a50521366f"
-  integrity sha512-+1mdWcfSJVUsaTIjN9zoezmUhfXo5l0vP7ekBMPo3jcS/aIkxHnXqAPsByszMZx/Y8oQBRJxJx5xg+RH3urzxA==
+lucide-react@^1.14.0, lucide-react@^1.23.0:
+  version "1.25.0"
+  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.25.0.tgz#c56fd69d3ac27c94714d8b9afda67e71db61e63c"
+  integrity sha512-/mdJTRbiwcLOQ1NZZK1amZF9rIZyvO18D6r9TngE6TG1NmqHgFuT4eE7Xrkm9UsXMbBJD1NlfwHVltCDWHrOTw==
 
 math-intrinsics@^1.1.0:
   version "1.1.0"
@@ -3407,10 +3469,19 @@ postcss@8.4.31:
     picocolors "^1.0.0"
     source-map-js "^1.0.2"
 
-postcss@^8.5.15, postcss@^8.5.6:
+postcss@^8.5.15:
   version "8.5.15"
   resolved "https://registry.yarnpkg.com/postcss/-/postcss-8.5.15.tgz#d1eaf677a324e9ec02196da2d3fecf4a0b9a735c"
   integrity sha512-FfR8sjd4em2T6fb3I2MwAJU7HWVMr9zba+enmQeeWFfCbm+UOC/0X4DS8XtpUTMwWMGbjKYP7xjfNekzyGmB3A==
+  dependencies:
+    nanoid "^3.3.12"
+    picocolors "^1.1.1"
+    source-map-js "^1.2.1"
+
+postcss@^8.5.17:
+  version "8.5.19"
+  resolved "https://registry.yarnpkg.com/postcss/-/postcss-8.5.19.tgz#45ad5cfde499408e20147348237551381a922037"
+  integrity sha512-Mz8SaolMd8nB+G13WkORcxQKHZ/NE4xXevtkJHVuG+guo9/wYKlIMTKAqGdEmYOXR2ijPjTYNHssizdaVSUNdQ==
   dependencies:
     nanoid "^3.3.12"
     picocolors "^1.1.1"
@@ -3573,6 +3644,11 @@ regexp.prototype.flags@^1.5.3, regexp.prototype.flags@^1.5.4:
     get-proto "^1.0.1"
     gopd "^1.2.0"
     set-function-name "^2.0.2"
+
+reselect@^5.2.0:
+  version "5.2.0"
+  resolved "https://registry.yarnpkg.com/reselect/-/reselect-5.2.0.tgz#f380ef7664332d26ea06c1cba04bdbbdcaa955f1"
+  integrity sha512-AgZ3UOZm3YndfrJ4OYjgrT7bmCm/1iqkjvEfH/oYjzh6PD2qw4QuT3jjnXIrpdt4MTpMXclMT3lXbmRY+XRakw==
 
 resolve-from@^4.0.0:
   version "4.0.0"
